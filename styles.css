@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: black;
+    font-family: Arial, sans-serif;
+}
+
+.game-container {
+    position: relative;
+}
+
+#score, #lives {
+    color: white;
+    font-size: 20px;
+    margin: 10px;
+}
+
+#game-board {
+    width: 560px;
+    height: 560px;
+    border: 2px solid blue;
+    background-color: black;
+    position: relative;
+    margin: 20px;
+}
+
+.wall {
+    position: absolute;
+    background-color: #0000ff;
+}
+
+.dot {
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.pacman {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: yellow;
+    border-radius: 50%;
+}
+
+.ghost {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: red;
+    border-radius: 15px 15px 0 0;
+}
